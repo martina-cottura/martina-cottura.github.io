@@ -21,6 +21,13 @@
   <header class="nav">
     <div class="wrap nav__inner">
       <a class="nav__brand" href="#inicio"><img src="assets/logo.svg" width="28" height="28" alt="">Martina Cottura<span class="nav__role">data analyst</span></a>
+      <nav class="nav__links" aria-label="Secciones">
+        <a href="#proyectos">Proyectos</a>
+        <a href="#stack">Stack</a>
+        <a href="#trayectoria">Trayectoria</a>
+        <a href="#contacto">Contacto</a>
+      </nav>
+      <a class="btn btn--primary btn--sm nav__cta" href="assets/CV_Martina_Cottura.pdf" download>CV en PDF</a>
       <nav class="switch" aria-label="Vista">
         <a class="switch__opt" href="#inicio" data-view="portfolio">Portfolio</a>
         <a class="switch__opt" href="#cv" data-view="cv">CV</a>
@@ -44,11 +51,17 @@
         <div class="hero__grid">
         <div class="hero__text">
           <p class="hero__lead">Trabajo el ciclo completo del dato con SQL, Python y Power BI. Sumo 4 años de investigación cuantitativa y 8 en retail y distribución B2B.</p>
+          <dl class="facts" aria-label="Datos clave">
+            <div><dt>Busco</dt><dd>Data Analyst, BI, Customer Analytics, análisis comercial</dd></div>
+            <div><dt>Stack</dt><dd>SQL (MySQL), Python (pandas), Power BI y DAX, Excel</dd></div>
+            <div><dt>Modalidad</dt><dd>Remoto, o híbrido en Mar del Plata</dd></div>
+            <div><dt>Idiomas</dt><dd>Español nativo, catalán C1</dd></div>
+          </dl>
           <div class="actions">
-            <a class="btn btn--primary" href="#proyectos">Ver proyectos</a>
-            <a class="btn" href="#cv">Ver mi CV</a>
+            <a class="btn btn--primary" href="assets/CV_Martina_Cottura.pdf" download>Descargar CV en PDF</a>
+            <a class="btn" href="#proyectos">Ver proyectos</a>
+            <a class="btn" href="https://www.linkedin.com/in/martinacottura" target="_blank" rel="noopener">LinkedIn</a>
           </div>
-          <p class="hero__seeking">Busco roles en Data Analytics, BI, Customer Analytics y análisis comercial, remotos o híbridos en Mar del Plata.</p>
         </div>
 
         <figure class="pipeline" aria-label="Cómo trabajo un proyecto de datos, de la limpieza a la decisión">
@@ -68,6 +81,11 @@
       <div class="wrap">
         <h2>Proyectos</h2>
         <p class="section__intro">Cada proyecto parte de una pregunta de negocio y termina en un hallazgo que se puede usar. La barra verde es ese hallazgo.</p>
+        <ul class="summary" aria-label="Resumen de proyectos">
+          <li><a href="#cumbres"><span class="summary__name">Customer Analytics, Cumbres Outdoor</span><span class="summary__meta">Individual, segmentación RFM y priorización de clientes</span><span class="summary__tools">Python, MySQL, Power BI</span></a></li>
+          <li><a href="#airbnb"><span class="summary__name">Mercado de Airbnb en Barcelona</span><span class="summary__meta">Equipo de 4, 16.676 anuncios</span><span class="summary__tools">Python, MySQL, Power BI</span></a></li>
+          <li><a href="#brecha"><span class="summary__name">La brecha que persiste</span><span class="summary__meta">Trabajo profesional publicado, 6 países</span><span class="summary__tools">Google Sheets, datos públicos</span></a></li>
+        </ul>
 
         <!-- Para sumar un proyecto: copiar un <article class="project"> completo. En cada .bar__fill, --v es el porcentaje. -->
 
@@ -98,10 +116,11 @@
               <a class="link" href="#cv-proyectos">Ver en el CV</a>
             </div>
           </div>
-          <a class="project__shot" href="https://github.com/martina-cottura/customer_analytics_retail_Python-Mysql-PowerBI" target="_blank" rel="noopener">
+          <button class="project__shot" type="button" data-zoom="assets/cumbres_analisis_clientes.png" aria-label="Ver el dashboard en grande">
             <img src="assets/cumbres_analisis_clientes.png" width="2075" height="1200" loading="lazy"
                  alt="Página del dashboard de Power BI con la segmentación RFM: peso de cada segmento en clientes y facturación, frecuencia, ticket y recencia">
-          </a>
+            <span class="project__zoom">Ver en grande</span>
+          </button>
         </article>
 
         <article class="project" id="airbnb">
@@ -131,10 +150,11 @@
               <a class="link" href="#cv-proyectos">Ver en el CV</a>
             </div>
           </div>
-          <a class="project__shot" href="https://github.com/martina-cottura/airbnb-barcelona-2025-python-sql-powerbi" target="_blank" rel="noopener">
+          <button class="project__shot" type="button" data-zoom="assets/airbnb_oferta.jpg" aria-label="Ver el dashboard en grande">
             <img src="assets/airbnb_oferta.jpg" width="1407" height="792" loading="lazy"
                  alt="Página del dashboard de Power BI con el mapa y los indicadores de la oferta de Airbnb en Barcelona">
-          </a>
+            <span class="project__zoom">Ver en grande</span>
+          </button>
         </article>
 
         <article class="project" id="brecha">
@@ -205,7 +225,35 @@
       </div>
     </section>
 
-    <section id="como-trabajo" class="section section--band">
+    <section id="stack" class="section section--band">
+      <div class="wrap">
+        <h2>Stack y dónde lo usé</h2>
+        <p class="section__intro">Cada herramienta, con el proyecto o el trabajo donde se puede ver aplicada.</p>
+        <div class="matrix-wrap">
+          <table class="matrix">
+            <thead><tr><th scope="col">Herramienta</th><th scope="col"><a href="#cumbres">Cumbres</a></th><th scope="col"><a href="#airbnb">Airbnb</a></th><th scope="col"><a href="#brecha">La brecha</a></th><th scope="col"><a href="#trayectoria">AnyBody</a></th><th scope="col"><a href="#trayectoria">UNMdP</a></th></tr></thead>
+            <tbody>
+              <tr><th scope="row"><span class="stack__tool">SQL / MySQL</span><span class="stack__what">Modelo entidad-relación, esquemas estrella y constelación, JOIN</span></th><td><span class="yes" role="img" aria-label="Sí"></span></td><td><span class="yes" role="img" aria-label="Sí"></span></td><td><span class="no" role="img" aria-label="No"></span></td><td><span class="no" role="img" aria-label="No"></span></td><td><span class="no" role="img" aria-label="No"></span></td></tr>
+              <tr><th scope="row"><span class="stack__tool">Python (pandas)</span><span class="stack__what">Limpieza, análisis exploratorio, validación</span></th><td><span class="yes" role="img" aria-label="Sí"></span></td><td><span class="yes" role="img" aria-label="Sí"></span></td><td><span class="no" role="img" aria-label="No"></span></td><td><span class="no" role="img" aria-label="No"></span></td><td><span class="no" role="img" aria-label="No"></span></td></tr>
+              <tr><th scope="row"><span class="stack__tool">Power BI y DAX</span><span class="stack__what">Modelado, medidas, dashboards de negocio</span></th><td><span class="yes" role="img" aria-label="Sí"></span></td><td><span class="yes" role="img" aria-label="Sí"></span></td><td><span class="no" role="img" aria-label="No"></span></td><td><span class="no" role="img" aria-label="No"></span></td><td><span class="no" role="img" aria-label="No"></span></td></tr>
+              <tr><th scope="row"><span class="stack__tool">Excel / Google Sheets</span><span class="stack__what">Tablas dinámicas, validación, gráficos</span></th><td><span class="no" role="img" aria-label="No"></span></td><td><span class="no" role="img" aria-label="No"></span></td><td><span class="yes" role="img" aria-label="Sí"></span></td><td><span class="yes" role="img" aria-label="Sí"></span></td><td><span class="no" role="img" aria-label="No"></span></td></tr>
+              <tr><th scope="row"><span class="stack__tool">SPSS</span><span class="stack__what">Procesamiento de encuestas y microdatos</span></th><td><span class="no" role="img" aria-label="No"></span></td><td><span class="no" role="img" aria-label="No"></span></td><td><span class="no" role="img" aria-label="No"></span></td><td><span class="yes" role="img" aria-label="Sí"></span></td><td><span class="yes" role="img" aria-label="Sí"></span></td></tr>
+              <tr><th scope="row"><span class="stack__tool">Git y GitHub</span><span class="stack__what">Repositorios documentados</span></th><td><span class="yes" role="img" aria-label="Sí"></span></td><td><span class="yes" role="img" aria-label="Sí"></span></td><td><span class="no" role="img" aria-label="No"></span></td><td><span class="no" role="img" aria-label="No"></span></td><td><span class="no" role="img" aria-label="No"></span></td></tr>
+            </tbody>
+          </table>
+        </div>
+        <ul class="stack-list">
+          <li><span class="stack__tool">SQL / MySQL</span><span class="stack-list__where">Cumbres, Airbnb</span></li>
+          <li><span class="stack__tool">Python (pandas)</span><span class="stack-list__where">Cumbres, Airbnb</span></li>
+          <li><span class="stack__tool">Power BI y DAX</span><span class="stack-list__where">Cumbres, Airbnb</span></li>
+          <li><span class="stack__tool">Excel / Google Sheets</span><span class="stack-list__where">La brecha, AnyBody</span></li>
+          <li><span class="stack__tool">SPSS</span><span class="stack-list__where">AnyBody, UNMdP</span></li>
+          <li><span class="stack__tool">Git y GitHub</span><span class="stack-list__where">Cumbres, Airbnb</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section id="como-trabajo" class="section">
       <div class="wrap">
         <h2>Qué sumo además de las herramientas</h2>
         <div class="principles">
@@ -269,10 +317,10 @@
     <section id="contacto" class="contact">
       <div class="wrap">
         <h2>¿Hablamos?</h2>
-        <p>La mejor forma de contactarme es por LinkedIn. Mi CV está en este mismo sitio, listo para descargar en PDF.</p>
+        <p>La mejor forma de contactarme es por LinkedIn. También podés descargar mi CV completo en PDF.</p>
         <div class="actions">
           <a class="btn btn--primary" href="https://www.linkedin.com/in/martinacottura" target="_blank" rel="noopener">Escribime por LinkedIn</a>
-          <a class="btn" href="#cv">Ver mi CV</a>
+          <a class="btn" href="assets/CV_Martina_Cottura.pdf" download>Descargar CV en PDF</a>
           <a class="btn" href="https://github.com/martina-cottura" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
@@ -285,7 +333,7 @@
     <div class="wrap">
       <div class="cv__bar">
         <p>Mi CV, con enlaces a cada proyecto del portfolio.</p>
-        <button class="btn btn--primary" type="button" id="print-cv">Descargar PDF</button>
+        <a class="btn btn--primary" href="assets/CV_Martina_Cottura.pdf" download>Descargar PDF</a>
       </div>
 
       <article class="sheet">
@@ -399,13 +447,18 @@
           </section>
           <section class="sheet__sec">
             <h2>Idiomas</h2>
-            <p>Español nativo, catalán C1, inglés B2 en desarrollo.</p>
+            <p>Español nativo, catalán C1.</p>
           </section>
         </div>
       </article>
     </div>
   </div>
   </main>
+
+  <dialog class="zoom" id="zoom" aria-label="Dashboard en grande">
+    <form method="dialog"><button class="btn btn--sm zoom__close" type="submit">Cerrar</button></form>
+    <img id="zoom-img" src="" alt="">
+  </dialog>
 
   <footer class="footer">
     <div class="wrap">© 2026 Martina Cottura, Mar del Plata, Argentina</div>
@@ -434,9 +487,19 @@
     window.addEventListener('hashchange', show);
     show();
 
-    document.getElementById('print-cv').addEventListener('click', () => {
-      try { window.print(); } catch (e) {}
-    });
+
+    // Capturas: al hacer clic se abren en grande; se cierra con el botón, Esc o un clic fuera.
+    const zoom = document.getElementById('zoom'), zoomImg = document.getElementById('zoom-img');
+    if (zoom && zoom.showModal) {
+      document.querySelectorAll('[data-zoom]').forEach(b => b.addEventListener('click', () => {
+        const img = b.querySelector('img');
+        zoomImg.src = b.dataset.zoom; zoomImg.alt = img ? img.alt : '';
+        zoom.showModal();
+      }));
+      zoom.addEventListener('click', e => { if (e.target === zoom) zoom.close(); });
+    } else {
+      document.querySelectorAll('[data-zoom]').forEach(b => b.addEventListener('click', () => { location.href = b.dataset.zoom; }));
+    }
 
     // Barras: arrancan llenas; con JS y sin "reducir movimiento" se completan una vez al entrar en pantalla.
     if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
