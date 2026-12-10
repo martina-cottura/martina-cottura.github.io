@@ -3,241 +3,447 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Martina Cottura · Analista de datos</title>
-  <meta name="description" content="Martina Cottura, analista de datos. Python · SQL · Power BI. Convierto datos de clientes y ventas en decisiones comerciales.">
-  <meta property="og:title" content="Martina Cottura · Analista de datos">
-  <meta property="og:description" content="Python · SQL · Power BI. Convierto datos de clientes y ventas en decisiones comerciales.">
+  <title>Martina Cottura, analista de datos</title>
+  <meta name="description" content="Martina Cottura, analista de datos en Mar del Plata. SQL, Power BI y Python, con 4+ años de investigación cuantitativa. Portfolio y CV.">
+  <meta property="og:title" content="Martina Cottura, analista de datos">
+  <meta property="og:description" content="SQL, Power BI y Python. Convierto datos de clientes y ventas en decisiones comerciales.">
   <meta property="og:image" content="https://martina-cottura.github.io/assets/cumbres_analisis_clientes.png">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@500;600;700;800&family=IBM+Plex+Mono:wght@400;500&family=Public+Sans:wght@400;500;600&display=swap" rel="stylesheet">
+  <meta name="theme-color" content="#0E1A2B">
+  <link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
 
+  <a class="skip" href="#proyectos">Ir a los proyectos</a>
+
   <header class="nav">
     <div class="wrap nav__inner">
       <a class="nav__brand" href="#inicio">Martina Cottura</a>
-      <nav class="nav__links" aria-label="Secciones">
-        <a href="#sobre-mi">Sobre mí</a>
-        <a href="#diferencial">Diferencial</a>
-        <a href="#proyectos">Proyectos</a>
-        <a href="#trabajos">Trabajos</a>
-        <a href="#habilidades">Habilidades</a>
-        <a href="#contacto">Contacto</a>
+      <nav class="switch" aria-label="Vista">
+        <a class="switch__opt" href="#inicio" data-view="portfolio">Portfolio</a>
+        <a class="switch__opt" href="#cv" data-view="cv">CV</a>
       </nav>
     </div>
   </header>
 
   <main>
+  <!-- ===================== VISTA PORTFOLIO ===================== -->
+  <div id="portfolio" class="view view--portfolio">
 
-    <!-- 1. Inicio -->
     <section id="inicio" class="hero">
-      <span class="blob blob--sage" aria-hidden="true"></span>
-      <span class="blob blob--sand" aria-hidden="true"></span>
       <div class="wrap hero__grid">
-      <img class="hero__photo" src="assets/martina_cottura.jpg" width="560" height="560" alt="Foto de Martina Cottura">
-      <div class="hero__inner">
-        <p class="eyebrow">Analista de datos</p>
-        <h1>Martina Cottura<span class="visually-hidden"> · Analista de datos</span></h1>
-        <span class="rule" aria-hidden="true"></span>
-        <ul class="pills" aria-label="Herramientas principales">
-          <li>Python</li><li>SQL</li><li>Power BI</li>
-        </ul>
-        <p class="hero__lead">Convierto datos de clientes y ventas en decisiones comerciales.</p>
-        <div class="actions">
-          <a class="btn btn--primary" href="https://github.com/martina-cottura" target="_blank" rel="noopener">GitHub</a>
-          <a class="btn btn--ghost" href="https://www.linkedin.com/in/martinacottura" target="_blank" rel="noopener">CV en LinkedIn</a>
+        <div class="hero__text">
+          <div class="byline">
+            <img src="assets/martina_cottura.jpg" width="560" height="560" alt="Foto de Martina Cottura">
+            <p><strong>Martina Cottura</strong><br>Analista de datos en Mar del Plata, Argentina</p>
+          </div>
+          <h1>Convierto datos de clientes y ventas en decisiones comerciales.</h1>
+          <p class="hero__lead">Trabajo el ciclo completo del dato con SQL, Python y Power BI. Sumo 4 años de investigación cuantitativa y 8 en retail y distribución B2B.</p>
+          <div class="actions">
+            <a class="btn btn--primary" href="#proyectos">Ver proyectos</a>
+            <a class="btn" href="#cv">Ver mi CV</a>
+          </div>
+          <p class="hero__seeking">Busco roles en Data Analytics, BI, Customer Analytics y análisis comercial, remotos o híbridos en Mar del Plata.</p>
         </div>
-      </div>
+
+        <figure class="pipeline" aria-label="Cómo trabajo un proyecto de datos, de la limpieza a la decisión">
+          <ol>
+            <li><span class="pipeline__tool">Python</span><span class="pipeline__what">Limpieza, análisis exploratorio y validación con pandas</span></li>
+            <li><span class="pipeline__tool">MySQL</span><span class="pipeline__what">Modelo entidad-relación, esquema estrella y consultas con JOIN</span></li>
+            <li><span class="pipeline__tool">Power BI</span><span class="pipeline__what">Modelado, medidas DAX y dashboards de negocio</span></li>
+            <li class="pipeline__end"><span class="pipeline__tool">Decisión</span><span class="pipeline__what">Una recomendación concreta y un informe para quien no es técnico</span></li>
+          </ol>
+          <figcaption>Así está armado Cumbres Outdoor, de punta a punta.</figcaption>
+        </figure>
       </div>
     </section>
 
-    <!-- 2. Sobre mí -->
-    <section id="sobre-mi" class="section">
-      <div class="wrap about">
-        <h2>Sobre mí</h2>
-        <div class="about__body">
-          <p class="about__lead">Analizo datos con criterio de investigadora y foco en el negocio.</p>
-          <p>Trabajo con Python, SQL, Power BI y Excel, desde la limpieza de los datos hasta el informe final. Me formé en Data Analytics en Unicorn Academy.</p>
-          <p>Antes trabajé más de 4 años con datos reales en investigación cuantitativa: coordiné un equipo de 6 encuestadores en el Censo Nacional 2022 (INDEC), diseñé y analicé las encuestas nacionales de talles de AnyBody Argentina y desarrollé 6 informes del estudio <em>La brecha que persiste</em>, de Chicas en Tecnología.</p>
-          <p>Busco roles en Data Analytics, BI, Customer Analytics y análisis comercial, remotos o presenciales/híbridos en Mar del Plata.</p>
-          <ul class="facts" aria-label="Trayectoria en cifras">
-            <li><span class="facts__n">8+</span><span class="facts__t">años en áreas comerciales y operativas</span></li>
-            <li><span class="facts__n">4+</span><span class="facts__t">años en investigación cuantitativa</span></li>
-            <li><span class="facts__n">6</span><span class="facts__t">informes analíticos por país publicados</span></li>
-            <li><span class="facts__n">2022</span><span class="facts__t">Censo Nacional · INDEC</span></li>
-          </ul>
-        </div>
-      </div>
-    </section>
-
-    <!-- Diferencial -->
-    <section id="diferencial" class="section diff">
-      <div class="wrap">
-        <h2>Mi diferencial</h2>
-        <p class="section__intro">Lo que sumo además de las herramientas.</p>
-        <div class="diff__grid">
-          <article class="diff__item">
-            <span class="diff__n">01</span>
-            <h3>Experiencia de negocio real</h3>
-            <p>Más de 8 años en retail y distribución B2B, incluida Open Sports: conozco las preguntas de un equipo comercial antes de abrir un dashboard.</p>
-          </article>
-          <article class="diff__item">
-            <span class="diff__n">02</span>
-            <h3>Mirada sociológica sobre el dato</h3>
-            <p>Pregunto cómo se construyó el dato y digo qué no puede responder: en Cumbres, "cliente en riesgo" es un criterio para priorizar contactos, no una predicción.</p>
-          </article>
-          <article class="diff__item">
-            <span class="diff__n">03</span>
-            <h3>Del dato a la decisión</h3>
-            <p>Cada análisis cierra con una recomendación y un informe para quien no es técnico. En Cumbres, uno técnico y otro para dirección.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <!-- 3. Proyectos -->
-    <section id="proyectos" class="section section--alt">
+    <section id="proyectos" class="section">
       <div class="wrap">
         <h2>Proyectos</h2>
+        <p class="section__intro">Cada proyecto parte de una pregunta de negocio y termina en un hallazgo que se puede usar. La barra cian es ese hallazgo.</p>
 
-        <!-- Para sumar un proyecto: copiar un <article class="project"> completo dentro de .projects -->
-        <div class="projects">
+        <!-- Para sumar un proyecto: copiar un <article class="project"> completo. En cada .bar__fill, --v es el porcentaje. -->
 
-          <article class="project">
-            <a class="project__media" href="https://github.com/martina-cottura/customer_analytics_retail_Python-Mysql-PowerBI" target="_blank" rel="noopener">
-              <img src="assets/cumbres_analisis_clientes.png" width="2075" height="1200" loading="lazy"
-                   alt="Página del dashboard de Power BI con la segmentación RFM: peso de cada segmento en clientes y facturación, frecuencia, ticket y recencia">
-            </a>
-            <div class="project__body">
-              <p class="badge">Datos sintéticos · ERP y CRM</p>
-              <h3>Customer Analytics · Cumbres Outdoor &amp; Deportes</h3>
-              <p>Análisis de la cartera de clientes de un retailer deportivo, a partir de registros que simulan un ERP y un CRM, período <span class="nowrap">2023-2025</span>.</p>
-              <p class="question"><span class="question__label">Pregunta de negocio</span>¿Cómo se distribuye el valor de la cartera de clientes y a qué clientes inactivos conviene contactar primero?</p>
-              <p class="finding"><span class="finding__label">Hallazgo clave</span>81 de los 271 clientes en riesgo concentran el 62,9% de la facturación histórica en riesgo.</p>
-              <ul class="tags" aria-label="Herramientas">
-                <li>Python</li><li>MySQL</li><li>Power BI</li><li>DAX</li>
-              </ul>
-              <a class="btn btn--primary" href="https://github.com/martina-cottura/customer_analytics_retail_Python-Mysql-PowerBI" target="_blank" rel="noopener">Ver proyecto</a>
+        <article class="project" id="cumbres">
+          <div class="project__text">
+            <p class="project__meta">Proyecto individual con datos sintéticos de ERP y CRM, 2023 a 2025</p>
+            <h3>Customer Analytics para Cumbres Outdoor &amp; Deportes</h3>
+            <p class="project__question">¿Cómo se distribuye el valor de la cartera de clientes y a qué clientes inactivos conviene contactar primero?</p>
+
+            <figure class="finding">
+              <p class="finding__head"><span class="finding__n">62,9%</span> de la facturación en riesgo se concentra en 81 clientes.</p>
+              <div class="bars">
+                <div class="bar">
+                  <p class="bar__label"><span>Clientes en riesgo que conviene contactar primero</span><span class="bar__v">81 de 271</span></p>
+                  <div class="bar__track"><span class="bar__fill" style="--v:29.9"></span></div>
+                </div>
+                <div class="bar bar--key">
+                  <p class="bar__label"><span>Su parte de la facturación histórica en riesgo</span><span class="bar__v">62,9%</span></p>
+                  <div class="bar__track"><span class="bar__fill" style="--v:62.9"></span></div>
+                </div>
+              </div>
+              <figcaption>"Cliente en riesgo" es un criterio para priorizar contactos, no una predicción.</figcaption>
+            </figure>
+
+            <ul class="tags" aria-label="Herramientas"><li>Python</li><li>MySQL</li><li>Power BI</li><li>DAX</li><li>RFM</li></ul>
+            <div class="project__links">
+              <a class="btn btn--primary" href="https://github.com/martina-cottura/customer_analytics_retail_Python-Mysql-PowerBI" target="_blank" rel="noopener">Ver el proyecto en GitHub</a>
+              <a class="link" href="#cv-proyectos">Ver en el CV</a>
             </div>
-          </article>
+          </div>
+          <a class="project__shot" href="https://github.com/martina-cottura/customer_analytics_retail_Python-Mysql-PowerBI" target="_blank" rel="noopener">
+            <img src="assets/cumbres_analisis_clientes.png" width="2075" height="1200" loading="lazy"
+                 alt="Página del dashboard de Power BI con la segmentación RFM: peso de cada segmento en clientes y facturación, frecuencia, ticket y recencia">
+          </a>
+        </article>
 
-          <article class="project">
-            <a class="project__media" href="https://github.com/martina-cottura/airbnb-barcelona-2025-python-sql-powerbi" target="_blank" rel="noopener">
-              <img src="assets/airbnb_oferta.jpg" width="1407" height="792" loading="lazy"
-                   alt="Página del dashboard de Power BI con el mapa y los indicadores de la oferta de Airbnb en Barcelona">
-            </a>
-            <div class="project__body">
-              <p class="badge">Datos públicos reales · Proyecto en equipo</p>
-              <h3>Mercado de Airbnb en Barcelona 2025</h3>
-              <p>Proyecto integrador del bootcamp de Unicorn Academy, en equipo, con datos públicos reales que Inside Airbnb obtiene por web scraping (septiembre de 2025).</p>
-              <p class="question"><span class="question__label">Pregunta de negocio</span>¿Cuál es la dimensión y la composición del mercado de Airbnb en Barcelona en volumen, precios, tipo de alojamiento y cumplimiento de licencias?</p>
-              <p class="finding"><span class="finding__label">Hallazgo clave</span>El 91,2% de los anuncios es de hosts con más de un anuncio, y el 59,6% está en Eixample y Ciutat Vella.</p>
-              <ul class="tags" aria-label="Herramientas">
-                <li>Python</li><li>MySQL</li><li>Power BI</li><li>DAX</li>
-              </ul>
-              <a class="btn btn--primary" href="https://github.com/martina-cottura/airbnb-barcelona-2025-python-sql-powerbi" target="_blank" rel="noopener">Ver proyecto</a>
+        <article class="project" id="airbnb">
+          <div class="project__text">
+            <p class="project__meta">Proyecto en equipo del bootcamp de Unicorn Academy con datos públicos de Inside Airbnb, septiembre de 2025</p>
+            <h3>Mercado de Airbnb en Barcelona 2025</h3>
+            <p class="project__question">¿Cuál es la dimensión y la composición del mercado en volumen, precios, tipo de alojamiento y cumplimiento de licencias?</p>
+
+            <figure class="finding">
+              <p class="finding__head"><span class="finding__n">91,2%</span> de los anuncios es de hosts que tienen más de uno.</p>
+              <div class="bars">
+                <div class="bar bar--key">
+                  <p class="bar__label"><span>Anuncios de hosts con más de un anuncio</span><span class="bar__v">91,2%</span></p>
+                  <div class="bar__track"><span class="bar__fill" style="--v:91.2"></span></div>
+                </div>
+                <div class="bar">
+                  <p class="bar__label"><span>Anuncios en Eixample y Ciutat Vella</span><span class="bar__v">59,6%</span></p>
+                  <div class="bar__track"><span class="bar__fill" style="--v:59.6"></span></div>
+                </div>
+              </div>
+              <figcaption>Porcentajes sobre los 16.676 anuncios de la ciudad.</figcaption>
+            </figure>
+
+            <ul class="tags" aria-label="Herramientas"><li>Python</li><li>MySQL</li><li>Power BI</li><li>DAX</li><li>Esquema constelación</li></ul>
+            <div class="project__links">
+              <a class="btn btn--primary" href="https://github.com/martina-cottura/airbnb-barcelona-2025-python-sql-powerbi" target="_blank" rel="noopener">Ver el proyecto en GitHub</a>
+              <a class="link" href="#cv-proyectos">Ver en el CV</a>
             </div>
-          </article>
+          </div>
+          <a class="project__shot" href="https://github.com/martina-cottura/airbnb-barcelona-2025-python-sql-powerbi" target="_blank" rel="noopener">
+            <img src="assets/airbnb_oferta.jpg" width="1407" height="792" loading="lazy"
+                 alt="Página del dashboard de Power BI con el mapa y los indicadores de la oferta de Airbnb en Barcelona">
+          </a>
+        </article>
 
-          <article class="project">
-            <a class="project__media" href="https://chicasentecnologia.org/labrechaquepersiste/" target="_blank" rel="noopener">
-              <img src="assets/cet_brecha.jpg" width="1600" height="900" loading="lazy"
-                   alt="Hallazgos de La brecha que persiste: menos del 23% de mujeres en carreras de programación, menos del 30% en desarrollo tecnológico y entre 29% y 43% en STEM">
-            </a>
-            <div class="project__body">
-              <p class="badge">Datos públicos · 6 países · Publicado</p>
-              <h3>La brecha que persiste · Chicas en Tecnología</h3>
-              <p>Desarrollé 6 informes analíticos, uno por país, sobre la participación de las mujeres en carreras universitarias de tecnología en América Latina (2018-2022). En cada uno, las estadísticas se leen a la luz del sistema educativo del país, lo que permite explicar por qué los resultados difieren. El estudio incluye además un informe regional.</p>
-              <p class="question"><span class="question__label">Pregunta de investigación</span>¿Cuántas mujeres faltan para alcanzar la paridad de género en las carreras de tecnología?</p>
-              <p class="finding"><span class="finding__label">Hallazgo clave</span>En programación, las mujeres no superan el 23% en ningún país, aunque son más del 50% de la matrícula universitaria.</p>
-              <ul class="tags" aria-label="Herramientas">
-                <li>Google Sheets</li><li>Análisis comparativo</li><li>Datos públicos</li>
-              </ul>
-              <p class="reportlinks"><span class="finding__label">Los 7 informes</span>
-                <a href="https://drive.google.com/drive/folders/1loAqxp3v1htAmoooOMqTwTxpTJA5uz-D" target="_blank" rel="noopener">Regional</a> ·
-                <a href="https://drive.google.com/drive/folders/1vy0IjDr6ZKZdTl2cDhVaqbGOCAzq9bom" target="_blank" rel="noopener">Argentina</a> ·
-                <a href="https://drive.google.com/drive/folders/1-iqacoHC-jkpKH3gyLwoXMhiBF6p9NBr" target="_blank" rel="noopener">Chile</a> ·
-                <a href="https://drive.google.com/drive/folders/15bt9_EiliCGyU7Ev52fovOqoUTZ6nj53" target="_blank" rel="noopener">Colombia</a> ·
-                <a href="https://drive.google.com/drive/folders/1OMrm4Ncjm7kDlAcIADQQIkjE4jMHzAmv" target="_blank" rel="noopener">México</a> ·
-                <a href="https://drive.google.com/drive/folders/1aZHOW_tXnlobn1vr9om-guQnhbtAve8l" target="_blank" rel="noopener">Perú</a> ·
-                <a href="https://drive.google.com/drive/folders/12TAbsGir2MCY4Z2J1ihzzTgpOCTtStqT" target="_blank" rel="noopener">Uruguay</a>
-              </p>
+        <article class="project" id="brecha">
+          <div class="project__text">
+            <p class="project__meta">Trabajo en equipo para Chicas en Tecnología, publicado en 2024, con datos públicos de 6 países (2018 a 2022)</p>
+            <h3>La brecha que persiste</h3>
+            <p class="project__question">¿Cuántas mujeres faltan para alcanzar la paridad de género en las carreras universitarias de tecnología en América Latina?</p>
+
+            <figure class="finding">
+              <p class="finding__head"><span class="finding__n">Menos del 23%</span> de quienes estudian programación son mujeres, en todos los países.</p>
+              <figcaption>Las mujeres son mayoría en la universidad de los 6 países, pero en programación quedan entre el 11% y el 23%. Mi parte en el equipo: los 6 informes por país, donde leo los números a la luz de cada sistema educativo. La segmentación de carreras en STEM, programación y desarrollo tecnológico la hizo en Python una compañera.</figcaption>
+            </figure>
+
+            <ul class="tags" aria-label="Herramientas"><li>Google Sheets</li><li>Análisis comparativo</li><li>Datos públicos</li></ul>
+            <p class="reports">Informes:
+              <a href="https://drive.google.com/drive/folders/1loAqxp3v1htAmoooOMqTwTxpTJA5uz-D" target="_blank" rel="noopener">Regional</a>,
+              <a href="https://drive.google.com/drive/folders/1vy0IjDr6ZKZdTl2cDhVaqbGOCAzq9bom" target="_blank" rel="noopener">Argentina</a>,
+              <a href="https://drive.google.com/drive/folders/1-iqacoHC-jkpKH3gyLwoXMhiBF6p9NBr" target="_blank" rel="noopener">Chile</a>,
+              <a href="https://drive.google.com/drive/folders/15bt9_EiliCGyU7Ev52fovOqoUTZ6nj53" target="_blank" rel="noopener">Colombia</a>,
+              <a href="https://drive.google.com/drive/folders/1OMrm4Ncjm7kDlAcIADQQIkjE4jMHzAmv" target="_blank" rel="noopener">México</a>,
+              <a href="https://drive.google.com/drive/folders/1aZHOW_tXnlobn1vr9om-guQnhbtAve8l" target="_blank" rel="noopener">Perú</a> y
+              <a href="https://drive.google.com/drive/folders/12TAbsGir2MCY4Z2J1ihzzTgpOCTtStqT" target="_blank" rel="noopener">Uruguay</a>
+            </p>
+            <div class="project__links">
               <a class="btn btn--primary" href="https://chicasentecnologia.org/labrechaquepersiste/" target="_blank" rel="noopener">Ver el estudio</a>
+              <a class="link" href="#cv-cet">Ver en el CV</a>
             </div>
-          </article>
+          </div>
+          <figure class="panel gap" aria-labelledby="gap-title">
+            <p class="panel__title" id="gap-title">Mujeres en programación frente al total de la universidad, por país</p>
+            <p class="gap__legend"><span><span class="gap__key gap__key--prog"></span>Carreras de programación</span><span><span class="gap__key gap__key--uni"></span>Total de la matrícula universitaria</span></p>
+            <ol class="gap__rows">
+              <li style="--u:54.7;--p:22.6">
+                <span class="gap__country">México<small>Pública: 56,2%</small></span>
+                <span class="gap__track"><span class="gap__line"></span><span class="gap__dot gap__dot--prog"></span><span class="gap__dot gap__dot--uni"></span></span>
+                <span class="gap__vals"><b>22,6%</b> / 54,7%</span>
+              </li>
+              <li style="--u:61.3;--p:20.3">
+                <span class="gap__country">Argentina<small>Pública: 81%</small></span>
+                <span class="gap__track"><span class="gap__line"></span><span class="gap__dot gap__dot--prog"></span><span class="gap__dot gap__dot--uni"></span></span>
+                <span class="gap__vals"><b>20,3%</b> / 61,3%</span>
+              </li>
+              <li style="--u:64;--p:20.1">
+                <span class="gap__country">Uruguay<small>Pública: 92%</small></span>
+                <span class="gap__track"><span class="gap__line"></span><span class="gap__dot gap__dot--prog"></span><span class="gap__dot gap__dot--uni"></span></span>
+                <span class="gap__vals"><b>20,1%</b> / 64%</span>
+              </li>
+              <li style="--u:55;--p:16.8">
+                <span class="gap__country">Colombia<small>Pública: 45,5%</small></span>
+                <span class="gap__track"><span class="gap__line"></span><span class="gap__dot gap__dot--prog"></span><span class="gap__dot gap__dot--uni"></span></span>
+                <span class="gap__vals"><b>16,8%</b> / 55%</span>
+              </li>
+              <li style="--u:51.2;--p:13.5">
+                <span class="gap__country">Perú<small>Pública: 24,2%</small></span>
+                <span class="gap__track"><span class="gap__line"></span><span class="gap__dot gap__dot--prog"></span><span class="gap__dot gap__dot--uni"></span></span>
+                <span class="gap__vals"><b>13,5%</b> / 51,2%</span>
+              </li>
+              <li style="--u:55.3;--p:11.1">
+                <span class="gap__country">Chile<small>Pública: 27,2%</small></span>
+                <span class="gap__track"><span class="gap__line"></span><span class="gap__dot gap__dot--prog"></span><span class="gap__dot gap__dot--uni"></span></span>
+                <span class="gap__vals"><b>11,1%</b> / 55,3%</span>
+              </li>
+            </ol>
+            <p class="gap__axis" aria-hidden="true"><span style="--x:0">0%</span><span style="--x:25">25%</span><span style="--x:50">Paridad 50%</span></p>
+            <figcaption>Los tres países con más mujeres en programación son los de mayor matrícula universitaria pública ("Pública" en cada fila). Fuente: La brecha que persiste, Chicas en Tecnología (2024), datos 2018 a 2022.</figcaption>
+          </figure>
+        </article>
+      </div>
+    </section>
 
+    <section id="como-trabajo" class="section section--band">
+      <div class="wrap">
+        <h2>Qué sumo además de las herramientas</h2>
+        <div class="principles">
+          <div>
+            <h3>Conozco las preguntas del negocio</h3>
+            <p>Más de 8 años en retail y distribución B2B, en Open Sports y Frozen Argentina. Sé qué necesita un equipo comercial antes de abrir un dashboard.</p>
+          </div>
+          <div>
+            <h3>Pregunto cómo se construyó el dato</h3>
+            <p>Vengo de la sociología: reviso de dónde sale cada número y digo con claridad qué puede responder y qué no.</p>
+          </div>
+          <div>
+            <h3>Cierro con una recomendación</h3>
+            <p>Cada análisis termina en una decisión posible y en un informe para quien no es técnico. En Cumbres hice uno técnico y otro para dirección.</p>
+          </div>
         </div>
       </div>
     </section>
 
-    <!-- 4. Trabajos anteriores -->
-    <section id="trabajos" class="section">
+    <section id="trayectoria" class="section">
       <div class="wrap">
-        <h2>Trabajos anteriores</h2>
-        <p class="section__intro">Análisis de datos en investigación social y de mercado.</p>
-        <!-- Para sumar un trabajo: copiar un <article class="work"> -->
-        <div class="works">
-          <article class="work">
-            <h3>AnyBody Argentina · Encuestas nacionales de talles</h3>
-            <p class="work__meta">2022 – 2025 · Remoto</p>
-            <p>Ediciones 2022 y 2024: construcción de la encuesta y análisis de los resultados sobre las dificultades de acceso a la diversidad de talles en indumentaria y calzado en Argentina.</p>
-            <a class="link" href="https://anybodyargentina.org/encuestas/" target="_blank" rel="noopener">Ver encuestas →</a>
-          </article>
-          <article class="work">
-            <h3>Tesis de grado · Género y liderazgo</h3>
-            <p class="work__meta">UNMDP · Ponencia 2021</p>
-            <p>Acceso de las mujeres a puestos de decisión en el mercado laboral argentino, con microdatos de la EPH (INDEC) de 2016 y 2020. Apliqué el esquema de clases CObHE, que permite captar la heterogeneidad estructural del mercado de trabajo en Argentina. Avance presentado en las XIV Jornadas de Sociología (UBA, 2021).</p>
-            <a class="link" href="https://cdsa.aacademica.org/000-074/211.pdf" target="_blank" rel="noopener">Ver ponencia (PDF) →</a>
-          </article>
-        </div>
+        <h2>Trayectoria en datos</h2>
+        <p class="section__intro">Más de 4 años con datos reales en investigación social y de mercado. El detalle completo está en el CV.</p>
+        <ol class="timeline">
+          <li>
+            <p class="timeline__when">2022 a 2025</p>
+            <div>
+              <h3>Analista de datos, AnyBody Argentina</h3>
+              <p>Diseño y control de calidad de las encuestas nacionales de talles, ediciones 2022 y 2024: unas 4.000 respuestas procesadas con SPSS y Google Sheets.</p>
+              <a class="link" href="https://anybodyargentina.org/encuestas/" target="_blank" rel="noopener">Ver las encuestas</a>
+            </div>
+          </li>
+          <li>
+            <p class="timeline__when">2023 a 2024</p>
+            <div>
+              <h3>Analista de datos, Chicas en Tecnología</h3>
+              <p>En un equipo de tres autoras, desarrollé los 6 informes por país del estudio La brecha que persiste, con bases públicas de los ministerios de educación.</p>
+              <a class="link" href="#brecha">Ver el proyecto</a>
+            </div>
+          </li>
+          <li>
+            <p class="timeline__when">2022 a 2024</p>
+            <div>
+              <h3>Analista de datos públicos, Universidad Nacional de Mar del Plata</h3>
+              <p>Análisis de la EPH (INDEC) sobre mercado laboral y estratificación social. Mi tesis sobre género y liderazgo usó esos microdatos y el esquema de clases CObHE.</p>
+              <a class="link" href="https://cdsa.aacademica.org/000-074/211.pdf" target="_blank" rel="noopener">Leer la ponencia (PDF)</a>
+            </div>
+          </li>
+          <li>
+            <p class="timeline__when">2022</p>
+            <div>
+              <h3>Coordinadora de recolección, Censo Nacional INDEC</h3>
+              <p>Coordiné un equipo de encuestadores y el cumplimiento de los protocolos de calidad del relevamiento en Mar del Plata.</p>
+            </div>
+          </li>
+        </ol>
+        <a class="btn" href="#cv">Ver el CV completo</a>
       </div>
     </section>
 
-    <!-- 5. Habilidades -->
-    <section id="habilidades" class="section section--alt">
+    <section id="contacto" class="contact">
       <div class="wrap">
-        <h2>Habilidades</h2>
-        <h3 class="skills__title">Análisis de datos</h3>
-        <ul class="skills">
-          <li>Python (pandas)</li>
-          <li>SQL (MySQL)</li>
-          <li>Power BI (modelado y DAX)</li>
-          <li>Excel y Google Sheets</li>
-          <li>Calidad y validación de datos</li>
-          <li>Comunicación de resultados a negocio</li>
-        </ul>
-        <h3 class="skills__title">Transferibles de la sociología</h3>
-        <ul class="skills skills--alt">
-          <li>Traducir necesidades de negocio en objetivos y preguntas de análisis</li>
-          <li>Definir un problema a partir de los datos</li>
-          <li>Pensamiento crítico</li>
-          <li>Entender el contexto en el que se construye el dato</li>
-          <li>Construcción de variables</li>
-          <li>Análisis de comportamiento y segmentación</li>
-          <li>Diseño metodológico</li>
-        </ul>
-      </div>
-    </section>
-
-    <!-- 6. Contacto -->
-    <section id="contacto" class="section contact">
-      <div class="wrap">
-        <h2>Contacto</h2>
-        <p class="section__intro">La mejor forma de contactarme es por LinkedIn, donde también está mi CV completo.</p>
+        <h2>¿Hablamos?</h2>
+        <p>La mejor forma de contactarme es por LinkedIn. Mi CV está en este mismo sitio, listo para descargar en PDF.</p>
         <div class="actions">
           <a class="btn btn--primary" href="https://www.linkedin.com/in/martinacottura" target="_blank" rel="noopener">Escribime por LinkedIn</a>
-          <a class="btn btn--ghost" href="https://github.com/martina-cottura" target="_blank" rel="noopener">GitHub</a>
+          <a class="btn" href="#cv">Ver mi CV</a>
+          <a class="btn" href="https://github.com/martina-cottura" target="_blank" rel="noopener">GitHub</a>
         </div>
       </div>
     </section>
+  </div>
 
+  <!-- ===================== VISTA CV ===================== -->
+  <!-- Para editar el CV: cambiar el texto de esta sección. Se imprime tal cual con "Descargar PDF". -->
+  <div id="cv" class="view view--cv">
+    <div class="wrap">
+      <div class="cv__bar">
+        <p>Mi CV, con enlaces a cada proyecto del portfolio.</p>
+        <button class="btn btn--primary" type="button" id="print-cv">Descargar PDF</button>
+      </div>
+
+      <article class="sheet">
+        <header class="sheet__head">
+          <div>
+            <h1 class="sheet__name">Martina Cottura</h1>
+            <p class="sheet__role">Analista de datos: SQL, Power BI, Python e investigación cuantitativa</p>
+            <p class="sheet__contact">Mar del Plata, Argentina
+              <span><a href="https://linkedin.com/in/martinacottura">linkedin.com/in/martinacottura</a></span>
+              <span><a href="https://github.com/martina-cottura">github.com/martina-cottura</a></span>
+              <span><a href="https://martina-cottura.github.io">martina-cottura.github.io</a></span>
+            </p>
+          </div>
+          <img src="assets/martina_cottura.jpg" width="560" height="560" alt="">
+        </header>
+
+        <section class="sheet__sec">
+          <h2>Perfil</h2>
+          <p>Analista de datos con 4+ años en investigación cuantitativa y 8 años de trayectoria comercial y operativa en retail y B2B. Trabajo el ciclo completo del dato: modelado relacional en SQL, limpieza y análisis exploratorio en Python, y modelos dimensionales y dashboards de negocio en Power BI (RFM, KPIs comerciales). Desde la sociología, formulo la pregunta correcta antes de responderla con datos.</p>
+        </section>
+
+        <section class="sheet__sec">
+          <h2>Stack técnico</h2>
+          <dl class="stack">
+            <div><dt>SQL / MySQL</dt><dd>Modelado entidad-relación, esquemas estrella y constelación, consultas con JOIN, agregaciones y subconsultas.</dd></div>
+            <div><dt>Power BI</dt><dd>Modelado de datos, medidas DAX y dashboards interactivos.</dd></div>
+            <div><dt>Python</dt><dd>Limpieza, análisis exploratorio y validación de consistencia con pandas y NumPy.</dd></div>
+            <div><dt>Excel y Sheets</dt><dd>Tablas dinámicas, funciones de búsqueda y validación, limpieza de datos.</dd></div>
+            <div><dt>Otros</dt><dd>SPSS, Git y GitHub.</dd></div>
+          </dl>
+        </section>
+
+        <section class="sheet__sec" id="cv-proyectos">
+          <h2>Proyectos de datos</h2>
+          <div class="item">
+            <p class="item__head"><strong>Customer Analytics, Cumbres Outdoor</strong><span>2025 a 2026</span></p>
+            <p class="item__sub">Proyecto individual de portfolio <a class="item__link" href="#cumbres">Ver en el portfolio</a></p>
+            <ul>
+              <li>Pipeline Python → MySQL → Power BI sobre un esquema estrella: hechos de transacciones con dimensiones de cliente, producto y tiempo, unidos con INNER y LEFT JOIN.</li>
+              <li>Segmentación RFM de la cartera: 81 de 271 clientes en riesgo concentran el 62,9% de la facturación en riesgo.</li>
+              <li>Dashboards con medidas DAX validadas y un informe técnico y otro para dirección.</li>
+            </ul>
+          </div>
+          <div class="item">
+            <p class="item__head"><strong>Mercado de Airbnb en Barcelona</strong><span>2025</span></p>
+            <p class="item__sub">Proyecto integrador del bootcamp de Unicorn Academy, equipo de 4 <a class="item__link" href="#airbnb">Ver en el portfolio</a></p>
+            <ul>
+              <li>Análisis de 16.676 anuncios con preguntas de negocio y entregables para un cliente simulado.</li>
+              <li>Modelo dimensional en constelación con dos tablas de hechos de distinta granularidad (más de 6 millones de registros de disponibilidad).</li>
+              <li>Dashboard de 4 páginas: oferta, concentración de mercado, cumplimiento normativo y estacionalidad.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="sheet__sec">
+          <h2>Experiencia en datos e investigación</h2>
+          <div class="item" id="cv-cet">
+            <p class="item__head"><strong>Analista de datos, Chicas en Tecnología</strong><span>oct. 2023 a dic. 2024</span></p>
+            <p class="item__sub">Remoto <a class="item__link" href="#brecha">Ver en el portfolio</a></p>
+            <ul>
+              <li>En un equipo de tres autoras, desarrollé los 6 informes por país del estudio La brecha que persiste, sobre mujeres en carreras de tecnología en América Latina: contexto de cada sistema educativo, gráficos en Google Sheets, interpretación y redacción.</li>
+              <li>Revisé y corregí la clasificación de carreras en STEM, programación y desarrollo tecnológico que una compañera segmentó en Python, y validé los datos en Google Sheets.</li>
+            </ul>
+          </div>
+          <div class="item">
+            <p class="item__head"><strong>Analista de datos, AnyBody Argentina</strong><span>mar. 2022 a dic. 2025</span></p>
+            <p class="item__sub">Remoto</p>
+            <ul>
+              <li>Diseño y control de calidad de las encuestas nacionales de talles, ediciones 2022 y 2024.</li>
+              <li>Procesé y validé unas 4.000 respuestas con SPSS y Google Sheets, y presenté síntesis de resultados al equipo.</li>
+            </ul>
+          </div>
+          <div class="item">
+            <p class="item__head"><strong>Analista de datos públicos, Universidad Nacional de Mar del Plata</strong><span>abr. 2022 a nov. 2024</span></p>
+            <ul>
+              <li>Análisis de la EPH (INDEC) con SPSS sobre mercado laboral y estratificación social; diseño de encuestas y entrevistas en profundidad.</li>
+            </ul>
+          </div>
+          <div class="item">
+            <p class="item__head"><strong>Coordinadora de recolección, INDEC, Censo Nacional 2022</strong><span>abr. a may. 2022</span></p>
+            <ul>
+              <li>Coordiné un equipo de encuestadores y el cumplimiento de los protocolos de calidad del relevamiento en Mar del Plata.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="sheet__sec">
+          <h2>Experiencia comercial y operativa</h2>
+          <div class="item">
+            <p class="item__head"><strong>Gestión de inventario y operaciones, Frozen Argentina</strong><span>dic. 2021 a la actualidad</span></p>
+            <ul>
+              <li>Abastecimiento de una cartera de más de 30 clientes B2B y una red de más de 5 proveedores: pedidos de reposición, órdenes de compra, recepción, cobros y conciliación de pagos.</li>
+            </ul>
+          </div>
+          <div class="item">
+            <p class="item__head"><strong>Asesora de ventas, Open Sports</strong><span>dic. 2016 a mar. 2022</span></p>
+            <ul>
+              <li>Seguimiento diario de KPIs comerciales (ventas, ticket promedio, venta por categoría) y objetivos mensuales superados en equipos de más de 20 personas.</li>
+            </ul>
+          </div>
+          <div class="item">
+            <p class="item__head"><strong>Asesora de ventas, Oysho (Inditex), Sabadell, España</strong><span>dic. 2015 a feb. 2016</span></p>
+          </div>
+        </section>
+
+        <div class="sheet__cols">
+          <section class="sheet__sec">
+            <h2>Formación</h2>
+            <p class="item__head"><strong>Bootcamp en Análisis de Datos, Unicorn Academy</strong><span>2025 a 2026</span></p>
+            <p class="item__head"><strong>Licenciatura en Sociología, UNMdP</strong><span>2011 a 2022</span></p>
+          </section>
+          <section class="sheet__sec">
+            <h2>Idiomas</h2>
+            <p>Español nativo, catalán C1, inglés B2 en desarrollo.</p>
+          </section>
+        </div>
+      </article>
+    </div>
+  </div>
   </main>
 
   <footer class="footer">
-    <div class="wrap">© 2026 Martina Cottura · Mar del Plata, Argentina</div>
+    <div class="wrap">© 2026 Martina Cottura, Mar del Plata, Argentina</div>
   </footer>
 
+  <script>
+  {
+    // Vistas: #cv y cualquier ancla que empiece con "cv-" muestran el CV; el resto, el portfolio.
+    // Sin JavaScript, las dos vistas se ven una debajo de la otra.
+    const root = document.documentElement;
+    root.classList.add('js');
+    const opts = document.querySelectorAll('.switch__opt');
+    let current = null;
+
+    const show = () => {
+      const h = location.hash.slice(1);
+      const view = (h === 'cv' || h.startsWith('cv-')) ? 'cv' : 'portfolio';
+      root.dataset.view = view;
+      opts.forEach(o => o.setAttribute('aria-current', o.dataset.view === view ? 'page' : 'false'));
+      document.title = view === 'cv' ? 'CV de Martina Cottura' : 'Martina Cottura, analista de datos';
+      const target = h && h !== 'cv' && h !== 'inicio' ? document.getElementById(h) : null;
+      if (target) target.scrollIntoView();
+      else if (current !== null && current !== view) window.scrollTo(0, 0);
+      current = view;
+    };
+    window.addEventListener('hashchange', show);
+    show();
+
+    document.getElementById('print-cv').addEventListener('click', () => {
+      try { window.print(); } catch (e) {}
+    });
+
+    // Barras: arrancan llenas; con JS y sin "reducir movimiento" se completan una vez al entrar en pantalla.
+    if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches) {
+      const figs = document.querySelectorAll('.finding');
+      figs.forEach(f => f.classList.add('is-waiting'));
+      const barObserver = new IntersectionObserver(entries => {
+        entries.forEach(e => {
+          if (e.isIntersecting) { e.target.classList.remove('is-waiting'); barObserver.unobserve(e.target); }
+        });
+      }, { threshold: 0.4 });
+      figs.forEach(f => barObserver.observe(f));
+    }
+  }
+  </script>
 </body>
 </html>
