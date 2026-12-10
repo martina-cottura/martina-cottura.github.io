@@ -8,8 +8,10 @@
   <meta property="og:title" content="Martina Cottura, analista de datos">
   <meta property="og:description" content="SQL, Power BI y Python. Convierto datos de clientes y ventas en decisiones comerciales.">
   <meta property="og:image" content="https://martina-cottura.github.io/assets/cumbres_analisis_clientes.png">
-  <meta name="theme-color" content="#0E1A2B">
+  <meta name="theme-color" content="#EFE9DD">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
   <link rel="preload" href="assets/fonts/schibsted-grotesk-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="preload" href="assets/fonts/jetbrains-mono-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="styles.css">
 </head>
 <body>
@@ -18,7 +20,7 @@
 
   <header class="nav">
     <div class="wrap nav__inner">
-      <a class="nav__brand" href="#inicio">Martina Cottura</a>
+      <a class="nav__brand" href="#inicio"><img src="assets/logo.svg" width="28" height="28" alt="">Martina Cottura<span class="nav__role">data analyst</span></a>
       <nav class="switch" aria-label="Vista">
         <a class="switch__opt" href="#inicio" data-view="portfolio">Portfolio</a>
         <a class="switch__opt" href="#cv" data-view="cv">CV</a>
@@ -31,13 +33,16 @@
   <div id="portfolio" class="view view--portfolio">
 
     <section id="inicio" class="hero">
-      <div class="wrap hero__grid">
-        <div class="hero__text">
+      <div class="wrap">
+        <div class="hero__top">
           <div class="byline">
             <img src="assets/martina_cottura.jpg" width="560" height="560" alt="Foto de Martina Cottura">
             <p><strong>Martina Cottura</strong><br>Analista de datos en Mar del Plata, Argentina</p>
           </div>
           <h1>Convierto datos de clientes y ventas en decisiones comerciales.</h1>
+        </div>
+        <div class="hero__grid">
+        <div class="hero__text">
           <p class="hero__lead">Trabajo el ciclo completo del dato con SQL, Python y Power BI. Sumo 4 años de investigación cuantitativa y 8 en retail y distribución B2B.</p>
           <div class="actions">
             <a class="btn btn--primary" href="#proyectos">Ver proyectos</a>
@@ -56,12 +61,13 @@
           <figcaption>Así está armado Cumbres Outdoor, de punta a punta.</figcaption>
         </figure>
       </div>
+      </div>
     </section>
 
     <section id="proyectos" class="section">
       <div class="wrap">
         <h2>Proyectos</h2>
-        <p class="section__intro">Cada proyecto parte de una pregunta de negocio y termina en un hallazgo que se puede usar. La barra cian es ese hallazgo.</p>
+        <p class="section__intro">Cada proyecto parte de una pregunta de negocio y termina en un hallazgo que se puede usar. La barra verde es ese hallazgo.</p>
 
         <!-- Para sumar un proyecto: copiar un <article class="project"> completo. En cada .bar__fill, --v es el porcentaje. -->
 
@@ -161,39 +167,39 @@
             <p class="panel__title" id="gap-title">Mujeres en programación frente al total de la universidad, por país</p>
             <p class="gap__legend"><span><span class="gap__key gap__key--prog"></span>Carreras de programación</span><span><span class="gap__key gap__key--uni"></span>Total de la matrícula universitaria</span></p>
             <ol class="gap__rows">
-              <li style="--u:54.7;--p:22.6">
-                <span class="gap__country">México<small>Pública: 56,2%</small></span>
-                <span class="gap__track"><span class="gap__line"></span><span class="gap__dot gap__dot--prog"></span><span class="gap__dot gap__dot--uni"></span></span>
-                <span class="gap__vals"><b>22,6%</b> / 54,7%</span>
-              </li>
               <li style="--u:61.3;--p:20.3">
                 <span class="gap__country">Argentina<small>Pública: 81%</small></span>
                 <span class="gap__track"><span class="gap__line"></span><span class="gap__dot gap__dot--prog"></span><span class="gap__dot gap__dot--uni"></span></span>
                 <span class="gap__vals"><b>20,3%</b> / 61,3%</span>
-              </li>
-              <li style="--u:64;--p:20.1">
-                <span class="gap__country">Uruguay<small>Pública: 92%</small></span>
-                <span class="gap__track"><span class="gap__line"></span><span class="gap__dot gap__dot--prog"></span><span class="gap__dot gap__dot--uni"></span></span>
-                <span class="gap__vals"><b>20,1%</b> / 64%</span>
-              </li>
-              <li style="--u:55;--p:16.8">
-                <span class="gap__country">Colombia<small>Pública: 45,5%</small></span>
-                <span class="gap__track"><span class="gap__line"></span><span class="gap__dot gap__dot--prog"></span><span class="gap__dot gap__dot--uni"></span></span>
-                <span class="gap__vals"><b>16,8%</b> / 55%</span>
-              </li>
-              <li style="--u:51.2;--p:13.5">
-                <span class="gap__country">Perú<small>Pública: 24,2%</small></span>
-                <span class="gap__track"><span class="gap__line"></span><span class="gap__dot gap__dot--prog"></span><span class="gap__dot gap__dot--uni"></span></span>
-                <span class="gap__vals"><b>13,5%</b> / 51,2%</span>
               </li>
               <li style="--u:55.3;--p:11.1">
                 <span class="gap__country">Chile<small>Pública: 27,2%</small></span>
                 <span class="gap__track"><span class="gap__line"></span><span class="gap__dot gap__dot--prog"></span><span class="gap__dot gap__dot--uni"></span></span>
                 <span class="gap__vals"><b>11,1%</b> / 55,3%</span>
               </li>
+              <li style="--u:55;--p:16.8">
+                <span class="gap__country">Colombia<small>Pública: 45,5%</small></span>
+                <span class="gap__track"><span class="gap__line"></span><span class="gap__dot gap__dot--prog"></span><span class="gap__dot gap__dot--uni"></span></span>
+                <span class="gap__vals"><b>16,8%</b> / 55%</span>
+              </li>
+              <li style="--u:54.7;--p:22.6">
+                <span class="gap__country">México<small>Pública: 56,2%</small></span>
+                <span class="gap__track"><span class="gap__line"></span><span class="gap__dot gap__dot--prog"></span><span class="gap__dot gap__dot--uni"></span></span>
+                <span class="gap__vals"><b>22,6%</b> / 54,7%</span>
+              </li>
+              <li style="--u:51.2;--p:13.5">
+                <span class="gap__country">Perú<small>Pública: 24,2%</small></span>
+                <span class="gap__track"><span class="gap__line"></span><span class="gap__dot gap__dot--prog"></span><span class="gap__dot gap__dot--uni"></span></span>
+                <span class="gap__vals"><b>13,5%</b> / 51,2%</span>
+              </li>
+              <li style="--u:64;--p:20.1">
+                <span class="gap__country">Uruguay<small>Pública: 92%</small></span>
+                <span class="gap__track"><span class="gap__line"></span><span class="gap__dot gap__dot--prog"></span><span class="gap__dot gap__dot--uni"></span></span>
+                <span class="gap__vals"><b>20,1%</b> / 64%</span>
+              </li>
             </ol>
             <p class="gap__axis" aria-hidden="true"><span style="--x:0">0%</span><span style="--x:25">25%</span><span style="--x:50">Paridad 50%</span></p>
-            <figcaption>Los tres países con más mujeres en programación son los de mayor matrícula universitaria pública ("Pública" en cada fila). Fuente: La brecha que persiste, Chicas en Tecnología (2024), datos 2018 a 2022.</figcaption>
+            <figcaption>Los países con más mujeres en programación (México, Argentina y Uruguay) son los de mayor matrícula universitaria pública ("Pública" en cada fila). Fuente: La brecha que persiste, Chicas en Tecnología (2024), datos 2018 a 2022.</figcaption>
           </figure>
         </article>
       </div>
